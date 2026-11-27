@@ -28,8 +28,8 @@ const map = L.map('map', {
 }).setView([-23.5505, -46.6333], 14);
 
 // 2. Adiciona os blocos de imagens do mapa (OpenStreetMap Voyager)
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    attribution: '©OpenStreetMap',
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
     maxZoom: 19
 }).addTo(map);
 
