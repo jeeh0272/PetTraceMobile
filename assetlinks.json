@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.pettracemobile.twa",
+        "sha256_cert_fingerprints": ["3C:95:9C:32:E0:11:5C:0F:B6:F2:58:DB:F2:68:5B:CF:B7:88:8B:33:FD:5F:4A:8B:A8:57:45:F7:07:E5:46:8E"]
+      }
+    }]
